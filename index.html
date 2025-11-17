@@ -1,0 +1,230 @@
+<!--comenzamos creando la estrucura basica
+de un documento html escribiendo <html y 
+teclenado enter para autocompletar, lo que creara
+la estructura que se llenara como se menciona a continuación...-->
+
+<!--indica el tipo de docuemnto-->
+<!DOCTYPE html> 
+<!--dentro de l etiqueta html esta todo el contenido del documento html-->
+<html> 
+<!------------encabezado de pagina----------->
+<!--dentro de la etiqueta head esta el encabezado del documento html-->
+<head> 
+	<title>Index</title> <!--dentro de la etiqueta tittle esta el titulo de la página-->
+	<link rel='stylesheet' href='estilos.css'/> <!--dentro de esta etiqueta esta la referencia a la hoja de estilos-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/> <!--viewport para trabajar responsive design-->
+</head>
+
+<!------------body de pagina----------->  
+<!--dentro de la estiqueta body tipicamente esta todo lo que contendra página-->
+<body> 
+<body style="background-color: #eadad1;">
+    </body>
+
+	<!--dentro de la estiqueta header esta todo lo que sera el encanbezado de la página, pudiendo colocarse dentro del body o antes del body-->
+	<header class='menu-container' id="inicio">
+
+      <div class='identificador'>
+        <!----modificar nombre y ruta de la imagen para cambiar el logo por el propio----->
+       <img src="imagenes/logo.png">
+      </div>
+
+      <div class='ligas-secciones'>
+      	<!----modificar nombre de la seccion acorde a la necesidad----->
+          <a href="#secc1">Museo de Louvre</a>
+          <a href="#secc2">Ponentes</a>
+          <a href="#secc3">Libros </a>
+          <a href="#secc4">Festival cinematografico</a>
+        </div>
+
+    </header>
+
+
+	<!--contenedor que agrupa todos los contenedores que tienen los contenidos de cada sección que aprecen entre el encabezado y pie de pagina-->
+    <main class="secciones">
+    	<!--contenedor para contenidos de cada sección-->
+    	<div class='seccion-contenedor' id="secc1">
+    		<!--contenedor para el texto de cada sección-->
+    		<div class="texto-secc"> </div>
+<br>
+<center> <h1> Museo Louvre Paris</center>
+<img src="imagenes/cartel.png" 
+         title="Img 2" 
+         style="display: block; margin: 0 auto; max-width: 80%;">
+
+
+	<br> <center> Haz clic en la imagen de abajo para ver completa </center>
+<div class='texto-secc' style="text-align: center;">
+
+<a href="360Visualizar.html">
+<img src="imagenes/descarga.png" title="Img 1b" alt="Imagen" class="centrada">
+
+ </a>
+
+    			<!--si se quiere modificar contenido susutituir el texto entre las etiquetas de texto tipo h1-->
+		        <h1>Museo de Louvre</h1>
+		     		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		        <center> <p>El Louvre es un laberinto de secretos. Mucho antes de su icónica Pirámide de Cristal una puerta de entrada moderna y simbólica, este palacio fue testigo de siglos de poder real, intriga política y tesoros ocultos. Con la temática de nuestro festival sobre conspiración y vigilancia, el museo se convierte en el escenario perfecto: un centro de control que resguarda más que arte. Desde su cripta medieval hasta las historias no contadas de sus colecciones y, curiosamente, sus recientes fallas de ciberseguridad, el Louvre es el lugar donde la historia, el arte y el poder se entrelazan de forma inquietante.</p> </center>
+		        <br><!--etiqueta para un brinco de renglón-->
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		        
+		        <br><!--etiqueta para un brinco de renglón-->
+    		</div>
+    		<!--contenedor para las imagenes de la sección 1, OJO: este tiene un layout para dos imagenes-->
+    		<div class="imgs-secc-1">
+    			<!--contenedor con las dos imagenes en su version de escritorio-->
+    			<div class="par-imgs-escritorio">
+    				<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+	        		<img src="imagenes/img1a.jpg" title="Img 1a">
+	        		<img src="imagenes/img1b.jpg" title="Img 1b">
+    			</div>
+    			<!--contenedor los dos textos de las dos imagenes en su version de escritorio-->
+    			<div class="par-imgs-escritorio">
+    				<!--texto para imagen a la izquierda-->
+	        		<p></p>
+	        		<!--texto para imagen a la derecha-->
+	        		<p></p>
+        		</div>
+        		<!--contenedor con las dos imagenes en su version mobile-->
+        		<div class="par-imgs-mobile">
+    				<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+	        		<img src="imagenes/img1a.png" title="Img 1a">
+	        		<!--texto para la imagen-->
+	        		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+	        		<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+	        		<img src="imagenes/img1b.png" title="Img 1b">
+	        		<!--texto para la imagen-->
+	        		<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    			</div>
+    		</div>
+
+    	</div>
+
+    	<!--contenedor para contenidos de cada sección-->
+    	<div class='seccion-contenedor' id="secc2">
+    		<!--contenedor para el texto de cada sección-->
+    		<div class="texto-secc">
+    			<!--si se quiere modificar contenido susutituir el texto entre las etiquetas de texto tipo h1-->
+		        <h1>Ponentes</h1>
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		    <center>  <p>En esta sección, el Festival reúne a las mentes más incisivas y controversiales que desafían la narrativa oficial. Desde el análisis histórico de imperios financieros hasta las complejidades de la ciberseguridad y la vigilancia global, estos autores y figuras clave ofrecen las herramientas para entender las fuerzas que moldean nuestro mundo. Prepara tu mente: el conocimiento es la primera línea de defensa.</p></center>  
+		        <br><!--etiqueta para un brinco de renglón-->
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		      <center><p> Jorge Guerra,	Antony Sutton,Guillermo Mas Arellano, George Orwell 1984, Pável Dúrov.</p></center>
+		        <br><!--etiqueta para un brinco de renglón-->
+    		</div>
+    		<!--contenedor para las imagenes de la sección OJO: este tiene un layout para una imagen-->
+    		<div class="contenedor-imagen">
+    			<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+        		<img  src="imagenes/img2.png" title="Img 2">
+        		<!--texto para la imagen-->
+        		
+    		</div>
+
+    	</div>
+
+    	<!--contenedor para contenidos de cada sección-->
+    	<div class='seccion-contenedor' id="secc3">
+    		<!--contenedor para el texto de cada sección-->
+    		<div class="texto-secc">
+    			<!--si se quiere modificar contenido susutituir el texto entre las etiquetas de texto tipo h1-->
+		        <h1>Libros</h1>
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		        <p>
+		        	<br> 1. George Orwell (1984)
+		        	<br> Temática: Novela distópica que muestra un futuro dominado por un gobierno totalitario que controla cada aspecto de la vida.
+
+<br> Enfoque en el Festival: Se explora la vigilancia, la censura y la manipulación de la verdad, revelando los peligros de perder la libertad y la individualidad.
+
+<br> 2. Un Mundo Feliz de Aldous Huxley
+<br>Temática: Relata una sociedad futurista donde la felicidad es obligatoria y la libertad individual ha sido reemplazada por el control científico.
+<br>Enfoque en el Festival: Huxley reflexiona sobre los riesgos de sacrificar la humanidad a cambio de la estabilidad, siendo una crítica a cómo el control se ejerce a través del placer y el consumo.
+
+<br>3. The Rape of the Mind: The Psychology of Thought de Joost Meerloo
+<br>Temática: Exploración de cómo los regímenes totalitarios manipulan la mente humana.
+<br>Enfoque en el Festival: Meerloo analiza los métodos psicológicos usados para destruir la libertad de pensamiento y advierte sobre los peligros del control mental a través del miedo, la propaganda y la presión social en sociedades modernas.
+
+<br>4. Confesiones de un gánster (Sicario) económico de John Perkins
+<br>Temática: Relato autobiográfico sobre la manipulación económica de países en desarrollo.
+<br>Enfoque en el Festival: Perkins revela las estrategias de poder económico utilizadas por corporaciones y gobiernos para el control político y financiero global, exponiendo las tácticas de los poderes invisibles.</p>
+		        <br><!--etiqueta para un brinco de renglón-->
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+
+		        <br><!--etiqueta para un brinco de renglón-->
+    		</div>
+    		<!--contenedor para las imagenes de la sección OJO: este tiene un layout para una imagen-->
+    		<div class="contenedor-imagen">
+    			<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+        		<img  src="imagenes/img3.png" title="Img 3">
+        		<!--texto para la imagen-->
+
+    	</div>
+
+    	<!--contenedor para contenidos de cada sección-->
+    	<div class='seccion-contenedor' id="secc4">
+    		<!--contenedor para el texto de cada sección-->
+    		<div class="texto-secc">
+    			<!--si se quiere modificar contenido susutituir el texto entre las etiquetas de texto tipo h1-->
+		        <h1>Festival cinematografico</h1>
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		        <p>Land Of The Blind (2006) 
+<br> Documental Zeitgesit
+<br> Documental The Money Masters/Los Amos del Dinero (1996) - Historia de los bancos centrales
+
+</p>
+		        <br><!--etiqueta para un brinco de renglón-->
+		        <!--si se quiere modificar contenido susutituir el texto entre las etiquetas de parrafo-->
+		       
+		        <br><!--etiqueta para un brinco de renglón-->
+    		</div>
+    		<!--contenedor para las imagenes de la sección OJO: este tiene un layout para una imagen-->
+    		<div class="contenedor-imagen-secc4">
+    			<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+        		<img  src="imagenes/img4.png" title="Img 4">
+        		<!--texto para la imagen-->
+        		 <a href="https://youtube.com/@festivaldesart?si=eT9Bb_M7S2tPSlIB" target="_blank">
+        		<p>Da clic en el siguiente enlace para ver los trailers: </p>
+
+    		</div>
+
+    	</div>
+
+    </main>
+
+    <!------------pie de pagina----------->
+    <!--dentro de la etiqueta footer esta todo lo que sera el pie de página, pudiendo colocarse dentro del body o despues del body-->
+	<footer>
+	   
+	    <div class='footer-item'>
+	      <!----modificar el href para que dirija una pagina especifica de facebook----->
+	      <a href="https://www.facebook.com/">
+	      	<img src="imagenes/fbk.png" title="Facebook">
+	      </a>
+	      <!----modificar el href para que dirija una pagina especifica de twitter----->
+	      <a href="https://twitter.com/">
+	      	<img src="imagenes/twt.png" title="Twitter">
+	      </a>
+	      <!----modificar el href para que dirija una pagina especifica de instagram----->
+	      <a href="http://instagram.com/">
+	      	<img src="imagenes/inst.png" title="Instagram">
+	      </a>
+	    </div>
+
+	    <div class="copyright">
+	    	<!----modificarlo con datos o mensaje propio----->
+	      <p style="">todos los derechos a sus respectivos autores</p>
+	    </div>
+	    
+	  </footer>
+	<!------------------------------------>
+
+	<!---------enlace que regresa al inicio de la pagina--------->
+	<!--dentro de la etiqueta "a" de tipo enlace esta la imagen que actua como icono que regresa al inicio de la página-->
+	    <a class="ir-arriba" title="Volver arriba" href="#inicio">
+	    	<!--si se quiere modificar contenido susutituir la imagen a la que referencia la etiqueta img-->
+	      	<img src="imagenes/flecha-arriba.png">
+	    </a>
+
+</body>
+
+</html>
